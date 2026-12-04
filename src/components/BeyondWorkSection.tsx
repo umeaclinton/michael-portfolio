@@ -27,7 +27,6 @@ const ROW_TWO: BeyondPhoto[] = [
   { src: "/images/beyond/beyond_07_lounge.webp", alt: "Travel lounge before a flight", aspect: "portrait" },
   { src: "/images/beyond/beyond_06_cafe.webp", alt: "Relaxed coffee break", aspect: "portrait" },
   { src: "/images/beyond/beyond_09_orange_wall.webp", alt: "Patterned shirt against orange wall", aspect: "portrait" },
-  { src: "/images/beyond/beyond_16_selfie.webp", alt: "Casual everyday selfie", aspect: "portrait" },
   { src: "/images/beyond/beyond_10_senator.webp", alt: "Classic black Senator attire", aspect: "portrait" },
 ];
 
