@@ -40,7 +40,7 @@ export default function HomePage() {
             >
               <div className="relative aspect-[4/5] w-full max-w-md mx-auto rounded-2xl overflow-hidden bg-flare border border-ink-200 shadow-2xl">
                 <Image
-                  src="/images/hero-portrait.jpg"
+                  src="/images/hero-portrait.webp"
                   alt={PROFILE.fullName}
                   fill
                   priority
@@ -265,7 +265,7 @@ export default function HomePage() {
               <div className="lg:col-span-5">
                 <div className="relative h-72 sm:h-96 lg:h-full min-h-[320px] rounded-2xl overflow-hidden border border-ink-200 bg-ink-50">
                   <Image
-                    src="/images/workspace-candid.jpg"
+                    src="/images/workspace-candid.webp"
                     alt="Michael working at his desk"
                     fill
                     className="object-cover"
