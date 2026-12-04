@@ -394,15 +394,31 @@ export default function HomePage() {
                       )}
                     </div>
 
-                    <div className="flex flex-wrap gap-1.5 pt-1">
-                      {project.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="px-2.5 py-1 rounded-full border border-ink-200 bg-black font-mono text-[10px] tracking-[0.08em] text-ink-800"
+                    <div className="space-y-4 pt-1">
+                      <div className="flex flex-wrap gap-1.5">
+                        {project.tags.map((tag) => (
+                          <span
+                            key={tag}
+                            className="px-2.5 py-1 rounded-full border border-ink-200 bg-black font-mono text-[10px] tracking-[0.08em] text-ink-800"
+                          >
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+
+                      <div className="pt-1 flex items-center justify-between gap-3">
+                        <a
+                          href={project.url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-flare hover:bg-flare-hover text-white font-mono text-[11px] font-medium tracking-[0.12em] uppercase transition-colors"
                         >
-                          {tag}
+                          {project.ctaLabel || "VIEW LIVE"} <ArrowUpRight className="w-3.5 h-3.5" />
+                        </a>
+                        <span className="font-mono text-[11px] text-ink-600 truncate">
+                          {project.displayUrl}
                         </span>
-                      ))}
+                      </div>
                     </div>
                   </div>
                 </motion.div>

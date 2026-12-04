@@ -27,6 +27,8 @@ export interface ProjectItem {
   year: string;
   url: string;
   displayUrl: string;
+  image?: string;
+  ctaLabel?: string;
   extraLinks?: ProjectLink[];
   description: string;
   bullets: string[];
@@ -273,6 +275,7 @@ export const PROJECTS: ProjectItem[] = [
     year: "2026",
     url: "https://admosplace.com",
     displayUrl: "admosplace.com",
+    image: "/images/projects/admos-place.png",
     description:
       "3-app production food ordering and kitchen operations platform: Next.js storefront, RBAC admin/rider portal, and Express/Prisma/Socket.io backend with Paystack and Google Routes geofencing.",
     bullets: [
@@ -291,6 +294,7 @@ export const PROJECTS: ProjectItem[] = [
     year: "2026",
     url: "https://umeafx.vercel.app",
     displayUrl: "umeafx.vercel.app",
+    image: "/images/projects/umeafx.png",
     description:
       "Multi-desk MQL5 Expert Advisors (QuadDesk v2.60), a 100ms Python MT5 master-to-client trade copier, historical backtesters, and a Next.js + Supabase SaaS portal.",
     bullets: [
@@ -309,6 +313,7 @@ export const PROJECTS: ProjectItem[] = [
     year: "2026",
     url: "https://oddsiq-ashy.vercel.app",
     displayUrl: "oddsiq-ashy.vercel.app",
+    image: "/images/projects/oddsiq.png",
     description:
       "Sports +EV discrepancy terminal combining Dixon-Coles, corner, and card friction models with GDELT 2.0 news ingestion, an 18-tool MCP server, and async PostgreSQL queues.",
     bullets: [
@@ -327,6 +332,7 @@ export const PROJECTS: ProjectItem[] = [
     year: "2025 to 2026",
     url: "https://wara-pathogen-surveillance.vercel.app",
     displayUrl: "wara-pathogen-surveillance.vercel.app",
+    image: "/images/projects/warabio.png",
     description:
       "Open-access pathogen surveillance research archive cataloging 40 structured scientific records, connecting microbiology domain work with clean web architecture.",
     bullets: [
@@ -345,6 +351,8 @@ export const PROJECTS: ProjectItem[] = [
     year: "2026",
     url: "https://www.youtube.com/@BioCrystalClear",
     displayUrl: "youtube.com/@BioCrystalClear",
+    image: "/images/projects/biocrystalclear.png",
+    ctaLabel: "VIEW CHANNEL",
     extraLinks: [
       { label: "YouTube", url: "https://www.youtube.com/@BioCrystalClear" },
       { label: "TikTok", url: "https://www.tiktok.com/@bio.crystal.clear" },
