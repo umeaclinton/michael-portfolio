@@ -17,6 +17,7 @@ import { Navbar } from "@/components/Navbar";
 import { Preloader } from "@/components/Preloader";
 import { SectionHeader } from "@/components/SectionHeader";
 import { ProjectPreview } from "@/components/ProjectPreview";
+import { BeyondWorkSection } from "@/components/BeyondWorkSection";
 import { ContactSection } from "@/components/ContactSection";
 
 export default function HomePage() {
@@ -471,7 +472,10 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 07 · CONTACT */}
+        {/* 07 · BEYOND THE WORK */}
+        <BeyondWorkSection />
+
+        {/* 08 · CONTACT */}
         <ContactSection />
       </main>
 

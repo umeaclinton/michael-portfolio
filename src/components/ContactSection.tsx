@@ -44,7 +44,7 @@ export function ContactSection() {
   return (
     <section id="contact" className="py-20 md:py-28 border-t border-ink-200">
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
-        <SectionHeader index="07" label="CONTACT">
+        <SectionHeader index="08" label="CONTACT">
           Have something worth building?{" "}
           <span className="font-serif italic font-normal text-flare">Let&apos;s talk.</span>
         </SectionHeader>
