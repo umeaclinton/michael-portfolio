@@ -14,20 +14,14 @@ const ROW_ONE: BeyondPhoto[] = [
   { src: "/images/beyond/beyond_01_dinner.webp", alt: "Evening dinner table", aspect: "landscape" },
   { src: "/images/beyond/beyond_14_gym.webp", alt: "Gym training session", aspect: "portrait" },
   { src: "/images/beyond/beyond_02_gallery.webp", alt: "Contemporary art gallery visit", aspect: "portrait" },
-  { src: "/images/beyond/beyond_05_desk.webp", alt: "Late-night minimalist desk setup", aspect: "landscape" },
-  { src: "/images/beyond/beyond_03_garden.webp", alt: "Afternoon outdoors in garden", aspect: "portrait" },
-  { src: "/images/beyond/beyond_13_campus.webp", alt: "Outdoors by mosaic facade", aspect: "portrait" },
   { src: "/images/beyond/beyond_04_boat.webp", alt: "Sunset boat ride across calm water", aspect: "portrait" },
 ];
 
 const ROW_TWO: BeyondPhoto[] = [
-  { src: "/images/beyond/beyond_11_outdoor.webp", alt: "Sunny afternoon in patterned shirt", aspect: "portrait" },
-  { src: "/images/beyond/beyond_08_art.webp", alt: "Minimalist terracotta sculpture in sunlight", aspect: "portrait" },
-  { src: "/images/beyond/beyond_15_studio.webp", alt: "Formal shirt and tie studio portrait", aspect: "portrait" },
-  { src: "/images/beyond/beyond_07_lounge.webp", alt: "Travel lounge before a flight", aspect: "portrait" },
   { src: "/images/beyond/beyond_06_cafe.webp", alt: "Relaxed coffee break", aspect: "portrait" },
-  { src: "/images/beyond/beyond_09_orange_wall.webp", alt: "Patterned shirt against orange wall", aspect: "portrait" },
-  { src: "/images/beyond/beyond_10_senator.webp", alt: "Classic black Senator attire", aspect: "portrait" },
+  { src: "/images/beyond/beyond_05_desk.webp", alt: "Late-night minimalist desk setup", aspect: "landscape" },
+  { src: "/images/beyond/beyond_07_lounge.webp", alt: "Travel lounge before a flight", aspect: "portrait" },
+  { src: "/images/beyond/beyond_08_art.webp", alt: "Minimalist terracotta sculpture in sunlight", aspect: "portrait" },
 ];
 
 function MarqueeRow({
