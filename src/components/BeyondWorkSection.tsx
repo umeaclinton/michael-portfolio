@@ -10,16 +10,16 @@ interface BeyondPhoto {
 }
 
 const ROW_ONE: BeyondPhoto[] = [
-  { src: "/images/beyond/beyond_11_beach.jpg", alt: "Walking along the shoreline at golden hour", aspect: "portrait" },
+  { src: "/images/beyond/beyond_03_garden.jpg", alt: "Afternoon outdoors in garden", aspect: "portrait" },
   { src: "/images/beyond/beyond_01_dinner.jpg", alt: "Evening dinner table", aspect: "landscape" },
   { src: "/images/beyond/beyond_02_gallery.jpg", alt: "Contemporary art gallery visit", aspect: "portrait" },
   { src: "/images/beyond/beyond_05_desk.jpg", alt: "Late-night minimalist desk setup", aspect: "landscape" },
-  { src: "/images/beyond/beyond_03_rooftop.jpg", alt: "Rooftop evening in the city", aspect: "portrait" },
+  { src: "/images/beyond/beyond_06_cafe.jpg", alt: "Relaxed coffee break", aspect: "portrait" },
   { src: "/images/beyond/beyond_04_boat.jpg", alt: "Sunset boat ride across calm water", aspect: "portrait" },
 ];
 
 const ROW_TWO: BeyondPhoto[] = [
-  { src: "/images/beyond/beyond_06_street.jpg", alt: "Afternoon walk past concrete and palms", aspect: "portrait" },
+  { src: "/images/beyond/beyond_11_outdoor.jpg", alt: "Sunny afternoon in patterned shirt", aspect: "portrait" },
   { src: "/images/beyond/beyond_08_art.jpg", alt: "Minimalist terracotta sculpture in sunlight", aspect: "portrait" },
   { src: "/images/beyond/beyond_07_lounge.jpg", alt: "Travel lounge before a flight", aspect: "portrait" },
   { src: "/images/beyond/beyond_01_dinner.jpg", alt: "Candlelit dinner plates", aspect: "landscape" },
