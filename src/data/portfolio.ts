@@ -46,7 +46,7 @@ export interface PrincipleItem {
 
 export const PROFILE = {
   navWordmark: "Michael Odoemenam",
-  footerWordmark: "Umea Labs",
+  footerWordmark: "Michael O.",
   fullName: "Michael Udochukwu Odoemenam",
   eyebrow: "MICHAEL UDOCHUKWU ODOEMENAM",
   availability: "AVAILABLE FOR ENGINEERING ROLES & CONTRACTS",
@@ -85,7 +85,7 @@ export const PROFILE = {
 export const ABOUT = {
   paragraphs: [
     "I am an Abuja-based software engineer and graduate from the University of Ibadan, Oyo State, Nigeria. My work covers commercial web platforms, algorithmic trading tools, and automated data pipelines.",
-    "Over the last four years, I have led engineering delivery as CTO at Admos Place, built multi-desk MQL5 Expert Advisors and a 100ms MT5 trade copier under UmeaFX, shipped a FastAPI analytics engine with an 18-tool MCP server for ODDSIQ, and published an open-access pathogen archive on Zenodo and Google Scholar.",
+    "Over the last four years, I have led engineering delivery as CTO at Admos Place, built multi-desk MQL5 Expert Advisors and a 100ms MT5 trade copier for UmeaFX, administered a 10,000+ user opportunity portal at UMEAFCN Hub, and published an open-access pathogen archive on Zenodo and Google Scholar.",
     "I prefer direct architecture, clean state management, and systems that work reliably without manual babysitting.",
   ],
   metaGrid: [
@@ -140,13 +140,13 @@ export const EXPERIENCE: ExperienceItem[] = [
   },
   {
     index: "02",
-    role: "Founder and Quantitative Systems Developer",
-    company: "UmeaFX / Umea Labs",
+    role: "Quantitative Systems Developer",
+    company: "UmeaFX",
     location: "Abuja, Nigeria",
     period: "2025 to Present",
-    type: "FOUNDER",
+    type: "ENGINEERING",
     summary:
-      "Built multi-desk MQL5 Expert Advisors, a 100ms Python MetaTrader 5 trade copier, historical backtesting pipelines, and a Next.js + Supabase client portal.",
+      "Engineered multi-desk MQL5 Expert Advisors, a 100ms Python MetaTrader 5 trade copier, historical backtesting pipelines, and a Next.js + Supabase client portal.",
     bullets: [
       "Engineered UmeaLabs_VOL10_QuadDesk_EA (v2.60) in MQL5 with daily risk caps, break-even automation, and partial profit taking.",
       "Built a 100ms Python MT5 copier syncing trades from master to subscriber accounts with cloud client management.",
@@ -290,7 +290,7 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: "umeafx",
     title: "UmeaFX Quant Ecosystem",
-    role: "Founder & Quant Dev",
+    role: "Quantitative Systems Dev",
     year: "2026",
     url: "https://umeafx.vercel.app",
     displayUrl: "umeafx.vercel.app",
@@ -305,25 +305,6 @@ export const PROJECTS: ProjectItem[] = [
     accentLabel: "ALGORITHMIC INFRASTRUCTURE",
     metricBadge: "100ms Copier | 3-Desk EA",
     visualType: "umeafx",
-  },
-  {
-    id: "oddsiq",
-    title: "ODDSIQ Intelligence",
-    role: "Backend & AI Architect",
-    year: "2026",
-    url: "https://oddsiq-ashy.vercel.app",
-    displayUrl: "oddsiq-ashy.vercel.app",
-    image: "/images/projects/oddsiq.webp",
-    description:
-      "Sports +EV discrepancy terminal combining Dixon-Coles, corner, and card friction models with GDELT 2.0 news ingestion, an 18-tool MCP server, and async PostgreSQL queues.",
-    bullets: [
-      "Built a FastAPI + asyncpg backend with atomic PostgreSQL news queues and 48/48 passing pytest tests.",
-      "Implemented an 18-tool MCP server for structured fixture, odds, and prediction queries.",
-    ],
-    tags: ["FastAPI", "Python", "PostgreSQL", "MCP SDK", "Redis", "Pytest"],
-    accentLabel: "QUANT + MCP ANALYTICS",
-    metricBadge: "48/48 Tests | 18 MCP Tools",
-    visualType: "oddsiq",
   },
   {
     id: "warabio",
