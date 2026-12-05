@@ -8,7 +8,7 @@ const LOG_LINES = [
   "> Initializing portfolio...",
   "> Loading 10K+ platform users served...",
   "> Syncing 40 indexed research records...",
-  "> Calibrating MQL5, FastAPI & Next.js systems...",
+  "> Calibrating MQL5, Python & Next.js systems...",
   "> Ready to build with you",
   "> Welcome. Let's build something solid.",
 ];
