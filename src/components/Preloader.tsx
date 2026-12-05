@@ -79,7 +79,7 @@ export function Preloader() {
       </div>
 
       {/* Terminal Log Card with Typewriter Effect */}
-      <div className="rounded-xl border border-ink-200 bg-[#070707] p-4 sm:p-5 font-mono text-xs space-y-2 min-h-[168px]">
+      <div className="rounded-xl border border-ink-200 bg-black p-4 sm:p-5 font-mono text-xs space-y-2 min-h-[168px]">
         {renderedLines.map((item, i) => (
           <div
             key={i}
@@ -115,7 +115,7 @@ export function Preloader() {
 
       {/* 2x2 Stats Grid customized to Michael's numbers */}
       <div className="grid grid-cols-2 gap-3">
-        <div className="rounded-xl border border-ink-200 bg-[#070707] p-4">
+        <div className="rounded-xl border border-ink-200 bg-black p-4">
           <div className="font-display text-2xl font-bold text-white">
             10K<span className="text-flare">+</span>
           </div>
@@ -124,7 +124,7 @@ export function Preloader() {
           </div>
         </div>
 
-        <div className="rounded-xl border border-ink-200 bg-[#070707] p-4">
+        <div className="rounded-xl border border-ink-200 bg-black p-4">
           <div className="font-display text-2xl font-bold text-white">
             4<span className="text-flare">+</span>
           </div>
@@ -133,7 +133,7 @@ export function Preloader() {
           </div>
         </div>
 
-        <div className="rounded-xl border border-ink-200 bg-[#070707] p-4">
+        <div className="rounded-xl border border-ink-200 bg-black p-4">
           <div className="font-display text-2xl font-bold text-white">
             40<span className="text-flare">+</span>
           </div>
@@ -142,7 +142,7 @@ export function Preloader() {
           </div>
         </div>
 
-        <div className="rounded-xl border border-ink-200 bg-[#070707] p-4">
+        <div className="rounded-xl border border-ink-200 bg-black p-4">
           <div className="font-display text-2xl font-bold text-flare">∞</div>
           <div className="font-mono text-[10px] tracking-[0.16em] uppercase text-ink-600 mt-1">
             SYSTEMS BUILDER
