@@ -357,6 +357,7 @@ export const PROJECTS: ProjectItem[] = [
     year: "2024 to 2026",
     url: "https://umeafcnhub.online",
     displayUrl: "umeafcnhub.online",
+    image: "/images/projects/umeafcn-hub.webp",
     description:
       "Opportunity discovery portal and automated broadcast system serving over 10,000 active users with Telegram Bot and X/Twitter API integration.",
     bullets: [
