@@ -6,6 +6,8 @@ export interface VideoProduction {
   duration: string;
   videoSrc?: string;
   posterSrc?: string;
+  externalUrl?: string;
+  externalLabel?: string;
   workflowSummary: string;
   topics: string[];
   aspect: "landscape" | "vertical";
@@ -111,6 +113,8 @@ export const VIDEO_PRODUCTIONS: VideoProduction[] = [
     duration: "2m 07s",
     videoSrc: "/videos/bcc-short-01.mp4",
     posterSrc: "/videos/posters/bcc-short-01.webp",
+    externalUrl: "https://www.tiktok.com/@bio.crystal.clear/video/7713595653665934613",
+    externalLabel: "Watch on TikTok",
     workflowSummary:
       "Fast-paced medical explainer reel with visual anatomical hooks, AI voiceover, and dynamic word-by-word captions.",
     topics: ["Stent", "Vocal Cords", "Knee", "Eye Lens"],
@@ -124,6 +128,8 @@ export const VIDEO_PRODUCTIONS: VideoProduction[] = [
     duration: "2m 17s",
     videoSrc: "/videos/bcc-short-02.mp4",
     posterSrc: "/videos/posters/bcc-short-02.webp",
+    externalUrl: "https://www.tiktok.com/@bio.crystal.clear/video/7714030007164620052",
+    externalLabel: "Watch on TikTok",
     workflowSummary:
       "End-to-end AI medical visualization breaking down how braces, cochlear implants, epidurals, and LASIK work inside the body.",
     topics: ["Braces", "Cochlear", "Epidural", "LASIK"],
@@ -137,6 +143,8 @@ export const VIDEO_PRODUCTIONS: VideoProduction[] = [
     duration: "2m 30s",
     videoSrc: "/videos/bcc-short-03.mp4",
     posterSrc: "/videos/posters/bcc-short-03.webp",
+    externalUrl: "https://www.tiktok.com/@bio.crystal.clear/video/7715113112432577800",
+    externalLabel: "Watch on TikTok",
     workflowSummary:
       "High-retention explainer combining custom AI clinical visuals, pacing cuts, and sound cues across four procedures.",
     topics: ["Root Canal", "Implant", "Pacemaker", "Stitches"],
@@ -150,6 +158,8 @@ export const VIDEO_PRODUCTIONS: VideoProduction[] = [
     duration: "2m 31s",
     videoSrc: "/videos/bcc-short-04.mp4",
     posterSrc: "/videos/posters/bcc-short-04.webp",
+    externalUrl: "https://www.tiktok.com/@bio.crystal.clear/video/7715371229405924629",
+    externalLabel: "Watch on TikTok",
     workflowSummary:
       "Visual science storytelling covering joint replacement, sinus mechanics, heart valves, and blood glucose regulation.",
     topics: ["Hip", "Sinus", "Heart Valve", "Glucose"],
@@ -163,9 +173,56 @@ export const VIDEO_PRODUCTIONS: VideoProduction[] = [
     duration: "2m 26s",
     videoSrc: "/videos/bcc-short-05.mp4",
     posterSrc: "/videos/posters/bcc-short-05.webp",
+    externalUrl: "https://www.tiktok.com/@bio.crystal.clear/video/7717297818225921301",
+    externalLabel: "Watch on TikTok",
     workflowSummary:
       "Focused biological sequence showing bone fracture healing stages from hematoma to remodeling with synced narration.",
     topics: ["Bone Repair", "Anatomy", "AI Scene Gen", "Sound Design"],
+    aspect: "vertical",
+  },
+  {
+    id: "bcc-short-06",
+    title: "BCC Short 06: 40C Fever",
+    client: "BCC (TikTok / IG Reels / YT Shorts)",
+    format: "Short-Form Single Deep Dive",
+    duration: "2m 07s",
+    videoSrc: "/videos/bcc-short-06.mp4",
+    posterSrc: "/videos/posters/bcc-short-06.webp",
+    externalUrl: "https://www.tiktok.com/@bio.crystal.clear/video/7718054859253173522",
+    externalLabel: "Watch on TikTok",
+    workflowSummary:
+      "AI-visualized immune response breakdown explaining what happens inside the body when temperature spikes to 40C.",
+    topics: ["40C Fever", "Immune Response", "AI Visuals", "Captions"],
+    aspect: "vertical",
+  },
+  {
+    id: "bcc-short-07",
+    title: "BCC Short 07: Ice-Cold Plunge",
+    client: "BCC (TikTok / IG Reels / YT Shorts)",
+    format: "Short-Form Single Deep Dive",
+    duration: "2m 11s",
+    videoSrc: "/videos/bcc-short-07.mp4",
+    posterSrc: "/videos/posters/bcc-short-07.webp",
+    externalUrl: "https://www.tiktok.com/@bio.crystal.clear/video/7718324549137485077",
+    externalLabel: "Watch on TikTok",
+    workflowSummary:
+      "Physiological deep dive into cold shock, vasoconstriction, and dopamine response during an ice-cold plunge.",
+    topics: ["Cold Plunge", "Physiology", "ElevenLabs", "CapCut"],
+    aspect: "vertical",
+  },
+  {
+    id: "bcc-short-08",
+    title: "BCC Short 08: Breath Hold",
+    client: "BCC (TikTok / IG Reels / YT Shorts)",
+    format: "Short-Form Single Deep Dive",
+    duration: "2m 12s",
+    videoSrc: "/videos/bcc-short-08.mp4",
+    posterSrc: "/videos/posters/bcc-short-08.webp",
+    externalUrl: "https://www.tiktok.com/@bio.crystal.clear/video/7720913903449935124",
+    externalLabel: "Watch on TikTok",
+    workflowSummary:
+      "Second-by-second breakdown of oxygen depletion, CO2 buildup, and mammalian dive reflex when holding your breath.",
+    topics: ["Breath Hold", "Respiratory", "AI Scene Gen", "Sound Design"],
     aspect: "vertical",
   },
   {

@@ -63,7 +63,7 @@ export default function CreativePage() {
                   <Film className="w-3.5 h-3.5" /> 01 · AI Video Production
                 </div>
                 <p className="text-xs sm:text-sm text-ink-800 leading-relaxed">
-                  6 BCC episodes (long-form YouTube + TikTok/Reels shorts) and commercial product reels for Kazak &amp; Admos Place.
+                  9 BCC episodes (1 long-form YouTube + 8 TikTok/Reels shorts) and commercial product reels for Kazak &amp; Admos Place.
                 </p>
               </div>
               <div className="rounded-2xl border border-ink-200 bg-ink-50 p-5 space-y-2">
