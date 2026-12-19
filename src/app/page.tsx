@@ -102,6 +102,12 @@ export default function HomePage() {
                 >
                   RÉSUMÉ <ArrowUpRight className="w-3.5 h-3.5" />
                 </Link>
+                <Link
+                  href="/creative"
+                  className="inline-flex items-center gap-1 px-3 py-2 font-mono text-xs tracking-[0.14em] uppercase text-ink-900 underline decoration-ink-400 underline-offset-4 hover:text-flare hover:decoration-flare transition-colors"
+                >
+                  DESIGN &amp; VIDEO <ArrowUpRight className="w-3.5 h-3.5" />
+                </Link>
               </div>
             </motion.div>
           </div>
@@ -438,6 +444,27 @@ export default function HomePage() {
               >
                 See more on GitHub <ArrowRight className="w-3.5 h-3.5" />
               </a>
+            </div>
+
+            {/* DESIGN, BRAND IDENTITY & VIDEO PRODUCTION ENTRY */}
+            <div className="mt-8 rounded-2xl border border-flare/40 bg-ink-50 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+              <div className="space-y-2 max-w-2xl">
+                <div className="font-mono text-[11px] tracking-[0.18em] uppercase text-flare">
+                  CREATIVE &amp; MEDIA PORTFOLIO
+                </div>
+                <h3 className="font-display text-2xl sm:text-3xl font-bold text-ink-950">
+                  Design, Brand Identity &amp; Video Production
+                </h3>
+                <p className="text-sm sm:text-base text-ink-800 leading-relaxed">
+                  Explore my non-engineering creative showcase: playable AI video productions for BCC, commercial product reels, 5 full brand identity case studies, 7 monochrome logomarks, and campaign graphics.
+                </p>
+              </div>
+              <Link
+                href="/creative"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-flare hover:bg-flare-hover text-white font-mono text-xs font-medium tracking-[0.14em] uppercase transition-colors shrink-0"
+              >
+                OPEN /CREATIVE SHOWCASE <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
           </div>
         </section>
