@@ -15,6 +15,7 @@ import {
   Copy,
   Play,
   ArrowRight,
+  ArrowUpRight,
 } from "lucide-react";
 import {
   BRAND_CASE_STUDIES,
@@ -28,7 +29,7 @@ import {
 type TabId = "video" | "branding" | "flyers";
 
 const TABS: { id: TabId; index: string; label: string; count: string }[] = [
-  { id: "video", index: "01", label: "AI Video & Reels", count: "7" },
+  { id: "video", index: "01", label: "AI Video & Reels", count: "10" },
   { id: "branding", index: "02", label: "Brand Identity & Logos", count: "5 + 7" },
   { id: "flyers", index: "03", label: "Flyers & Graphics", count: "9" },
 ];
@@ -246,15 +247,28 @@ export function CreativeShowcase() {
                       </p>
                     </div>
 
-                    <div className="flex flex-wrap gap-1.5 pt-1">
-                      {video.topics.map((topic) => (
-                        <span
-                          key={topic}
-                          className="px-2.5 py-1 rounded-full border border-ink-200 bg-black font-mono text-[10px] text-ink-800"
+                    <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+                      <div className="flex flex-wrap gap-1.5">
+                        {video.topics.map((topic) => (
+                          <span
+                            key={topic}
+                            className="px-2.5 py-1 rounded-full border border-ink-200 bg-black font-mono text-[10px] text-ink-800"
+                          >
+                            {topic}
+                          </span>
+                        ))}
+                      </div>
+
+                      {video.externalUrl && (
+                        <a
+                          href={video.externalUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-flare/50 bg-flare/10 hover:bg-flare text-flare hover:text-white font-mono text-[10px] tracking-[0.12em] uppercase transition-colors shrink-0"
                         >
-                          {topic}
-                        </span>
-                      ))}
+                          {video.externalLabel || "Watch on TikTok"} <ArrowUpRight className="w-3 h-3" />
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>
