@@ -31,7 +31,7 @@ type TabId = "video" | "branding" | "flyers";
 const TABS: { id: TabId; index: string; label: string; count: string }[] = [
   { id: "video", index: "01", label: "AI Video & Reels", count: "10" },
   { id: "branding", index: "02", label: "Brand Identity & Logos", count: "5 + 7" },
-  { id: "flyers", index: "03", label: "Flyers & Graphics", count: "9" },
+  { id: "flyers", index: "03", label: "Flyers & Graphics", count: "14" },
 ];
 
 export function CreativeShowcase() {
