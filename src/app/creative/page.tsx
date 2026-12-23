@@ -79,7 +79,7 @@ export default function CreativePage() {
                   <Sparkles className="w-3.5 h-3.5" /> 03 · Marketing Graphics
                 </div>
                 <p className="text-xs sm:text-sm text-ink-800 leading-relaxed">
-                  9 standalone campaign flyers &amp; infographics for podcasts, hospitality, fintech, beauty, and live events.
+                  14 standalone campaign flyers &amp; infographics for healthcare clinics, podcasts, hospitality, fintech, beauty, and live events.
                 </p>
               </div>
             </div>

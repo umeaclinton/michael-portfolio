@@ -400,6 +400,41 @@ export const MONOCHROME_LOGOMARKS: MonochromeLogomark[] = [
 
 export const SOCIAL_FLYERS: SocialFlyer[] = [
   {
+    id: "hcf-clinical-grid",
+    title: "HCF Clinics - Holiday Urgent Care & Psychiatry",
+    client: "Healthy Choice Family Clinic",
+    category: "Healthcare / Campaign Flyer",
+    imageSrc: "/images/creative/flyer-hcf-clinical-grid.webp",
+  },
+  {
+    id: "hcf-bold-blue",
+    title: "HCF Clinics - Mental Health Holiday Support",
+    client: "Healthy Choice Family Clinic",
+    category: "Healthcare / Campaign Flyer",
+    imageSrc: "/images/creative/flyer-hcf-bold-blue.webp",
+  },
+  {
+    id: "hcf-deep-navy",
+    title: "HCF Clinics - Deep Navy Editorial",
+    client: "Healthy Choice Family Clinic",
+    category: "Healthcare / Campaign Flyer",
+    imageSrc: "/images/creative/flyer-hcf-deep-navy.webp",
+  },
+  {
+    id: "hcf-blue-gradient",
+    title: "HCF Clinics - Blue Gradient Program",
+    client: "Healthy Choice Family Clinic",
+    category: "Healthcare / Campaign Flyer",
+    imageSrc: "/images/creative/flyer-hcf-blue-gradient.webp",
+  },
+  {
+    id: "hcf-warm-editorial",
+    title: "HCF Clinics - Warm Editorial Appointment",
+    client: "Healthy Choice Family Clinic",
+    category: "Healthcare / Campaign Flyer",
+    imageSrc: "/images/creative/flyer-hcf-warm-editorial.webp",
+  },
+  {
     id: "jonzing-boy",
     title: "The Jonzing Boy Podcast",
     client: "The Jonzing Boy",
